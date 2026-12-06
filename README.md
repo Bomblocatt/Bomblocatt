@@ -13,7 +13,7 @@ I am a software explorer embarking on a journey to learn, create, and build amaz
 - 🔭 **Current Focus**: Building foundation skills and exploring new programming languages.
 - 🌱 **Learning**: Dive into coding, algorithms, and web development.
 - 💬 **Ask me about**: Anything! I'm always open to questions and ready to chat.
-- 📫 **How to reach me**: [Insert your Email/Social links below!]
+- 📫 **How to reach me**: barberquebaconburger@gmail.com
 
 ---
 
@@ -35,14 +35,6 @@ Here are some of the technologies and tools I'm learning and working with:
 
 > *Note: I'm constantly expanding this list as I explore more technologies!*
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bomblocatt&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Bomblocatt's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bomblocatt&layout=compact&theme=radical" alt="Bomblocatt's Top Languages" />
-</p>
 
 ---
 
@@ -51,7 +43,7 @@ Here are some of the technologies and tools I'm learning and working with:
 Let's connect and share ideas!
 
 <p align="left">
-  <a href="mailto:adhlidp113@gmail.com">
+  <a href="mailto:barberquebaconburger@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://linkedin.com/in/adhli-dp">
